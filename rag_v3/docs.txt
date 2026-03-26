@@ -1,0 +1,3 @@
+Artificial intelligence is the simulation of human intelligence by machines.
+Machine learning is a subset of AI that learns patterns from data.
+Deep learning uses neural networks to model complex representations.
